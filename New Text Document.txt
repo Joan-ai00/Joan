@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Joan Beauty Saloon</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f8f8f8;
+            color: #333;
+            margin: 0;
+            padding: 0;
+        }
+        header {
+            background-color: #ff69b4;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+        main {
+            padding: 20px;
+        }
+        .contact {
+            margin-top: 20px;
+            font-weight: bold;
+        }
+        footer {
+            background-color: #ff69b4;
+            color: white;
+            text-align: center;
+            padding: 10px;
+            position: fixed;
+            width: 100%;
+            bottom: 0;
+        }
+        img.logo {
+            max-width: 150px;
+            margin-bottom: 10px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <img src="https://via.placeholder.com/150x100.png?text=Logo" alt="Joan Beauty Saloon Logo" class="logo">
+        <h1>Joan Beauty Saloon</h1>
+        <p>Nairobi County, Kenya</p>
+    </header>
+    <main>
+        <h2>Welcome to Joan Beauty Saloon</h2>
+        <p>Professional beauty services for everyone. Our goal is to make you look and feel amazing.</p>
+        <div class="contact">
+            <p>Contact us: 0710513130</p>
+        </div>
+    </main>
+    <footer>
+        &copy; 2025 Joan Beauty Saloon. All Rights Reserved.
+    </footer>
+</body>
+</html>
